@@ -1,0 +1,44 @@
+{
+    "title": "System Policy Rule (com.apple.systempolicy.rule)",
+    "description": "The payload that configures the system policy.",
+    "properties": {
+        "Requirement": {
+            "type": "string",
+            "description": "The policy requirement. This key must follow the syntax described in Code Signing Requirement Language (https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/RequirementLang/RequirementLang.html#//apple_ref/doc/uid/TP40005929-CH5).",
+            "property_order": 5
+        },
+        "Comment": {
+            "type": "string",
+            "description": "This string appears in the System Policy UI. If it's missing, the device enters 'PayloadDisplayName' or 'PayloadDescription' into this field before adding the rule to the System Policy database.",
+            "property_order": 10
+        },
+        "Priority": {
+            "type": "number",
+            "description": "The rule's priority.",
+            "property_order": 15
+        },
+        "Expiration": {
+            "type": "date",
+            "description": "The expiration date for rules being processed.",
+            "property_order": 20
+        },
+        "OperationType": {
+            "type": "string",
+            "default": "operation:execute",
+            "description": "The type of operation.",
+            "enum": [
+                "operation:execute",
+                "operation:install",
+                "operation:lsopen"
+            ],
+            "options": {
+                "enum_titles": [
+                    "Execute",
+                    "Install",
+                    "Open Document"
+                ]
+            },
+            "property_order": 25
+        }
+    }
+}
