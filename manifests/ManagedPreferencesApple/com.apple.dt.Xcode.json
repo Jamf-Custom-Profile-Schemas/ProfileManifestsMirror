@@ -35,6 +35,13 @@
             "default": true,
             "description": "If 'false', disables the showing of completions when Escape is pressed.",
             "property_order": 20
+        },
+        "DVTWorkspaceDimUnfocusedEditorPanes": {
+            "type": "boolean",
+            "title": "Dim Unfocused Editor Panes",
+            "default": true,
+            "description": "If 'false', disables the dimming of code editors other than the one focused, when working with multiple editors in the same window.",
+            "property_order": 25
         }
     }
 }
