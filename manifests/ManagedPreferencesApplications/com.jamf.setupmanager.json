@@ -430,7 +430,7 @@
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#user-entry"
+                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md"
                 }
             ],
             "properties": {
@@ -445,7 +445,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -456,7 +456,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -471,7 +471,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -482,7 +482,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -493,7 +493,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -505,7 +505,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -522,7 +522,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -533,7 +533,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -548,7 +548,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -559,7 +559,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -570,7 +570,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -582,7 +582,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -599,7 +599,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -610,7 +610,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -625,7 +625,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -636,7 +636,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -647,7 +647,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -659,7 +659,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -676,7 +676,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -687,7 +687,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -702,7 +702,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -713,7 +713,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -724,7 +724,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -736,7 +736,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -753,7 +753,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -764,7 +764,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -779,7 +779,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -790,7 +790,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -801,7 +801,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -813,7 +813,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -830,7 +830,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -841,7 +841,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -856,7 +856,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -867,7 +867,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -878,7 +878,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -890,7 +890,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -907,7 +907,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -918,7 +918,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -933,7 +933,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -944,7 +944,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -955,7 +955,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -967,7 +967,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -984,7 +984,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -995,7 +995,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -1010,7 +1010,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -1021,7 +1021,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -1032,7 +1032,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -1044,7 +1044,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -1061,7 +1061,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -1072,7 +1072,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -1087,7 +1087,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -1098,7 +1098,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -1109,7 +1109,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -1121,7 +1121,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -1138,7 +1138,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -1149,7 +1149,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -1164,7 +1164,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -1175,7 +1175,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -1186,7 +1186,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -1198,7 +1198,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -1216,7 +1216,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#default"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#default"
                                 }
                             ]
                         },
@@ -1227,7 +1227,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#placeholder"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#placeholder"
                                 }
                             ]
                         },
@@ -1242,7 +1242,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#options"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#options"
                                 }
                             ]
                         },
@@ -1253,7 +1253,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validation"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validation"
                                 }
                             ]
                         },
@@ -1264,7 +1264,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#validationmessage"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#validationmessage"
                                 }
                             ]
                         },
@@ -1276,7 +1276,7 @@
                             "links": [
                                 {
                                     "rel": "More information",
-                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#label-1"
+                                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#label"
                                 }
                             ]
                         }
@@ -1293,12 +1293,163 @@
                     "links": [
                         {
                             "rel": "More information",
-                            "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#conditionally-show-the-user-entry-for-certain-users"
+                            "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry-Legacy.md#conditionally-show-the-user-entry-for-certain-users"
                         }
                     ]
                 }
             },
             "property_order": 140
+        },
+        "userEntries": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "identifier": {
+                        "type": "string",
+                        "title": "Identifer",
+                        "description": "Unique identifier for user entry field",
+                        "links": [
+                            {
+                                "rel": "More information",
+                                "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry.md#identifier"
+                            }
+                        ],
+                        "enum": [
+                            "userID",
+                            "email",
+                            "endUsername",
+                            "realname",
+                            "position",
+                            "phone",
+                            "department",
+                            "building",
+                            "room",
+                            "assetTag",
+                            "computerName"
+                        ]
+                    },
+                    "default": {
+                        "type": "string",
+                        "title": "Default value",
+                        "description": "A pre-populated value for the field. Supports substitutions.",
+                        "links": [
+                            {
+                                "rel": "More information",
+                                "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry.md#default"
+                            }
+                        ]
+                    },
+                    "placeholder": {
+                        "type": "string",
+                        "title": "Placeholder value",
+                        "description": "A placeholder value for the field. This is displayed in gray when no value has been entered. Supports substitutions.",
+                        "links": [
+                            {
+                                "rel": "More information",
+                                "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry.md#placeholder"
+                            }
+                        ]
+                    },
+                    "options": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "title": "Option"
+                        },
+                        "title": "Options",
+                        "links": [
+                            {
+                                "rel": "More information",
+                                "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry.md#options"
+                            }
+                        ]
+                    },
+                    "validation": {
+                        "type": "string",
+                        "title": "Validation",
+                        "description": "A regular expression used to validate the value of the field.",
+                        "links": [
+                            {
+                                "rel": "More information",
+                                "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry.md#validation"
+                            }
+                        ]
+                    },
+                    "validationMessage": {
+                        "type": "string",
+                        "title": "Validation Message",
+                        "description": "A message displayed to the user when the field fails to match the regular expression. Supports substitutions.",
+                        "links": [
+                            {
+                                "rel": "More information",
+                                "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry.md#validationmessage"
+                            }
+                        ]
+                    },
+                    "label": {
+                        "type": "string",
+                        "title": "Label Override",
+                        "description": "Override the default label of the field.",
+                        "links": [
+                            {
+                                "rel": "More information",
+                                "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry.md#label"
+                            }
+                        ]
+                    },
+                    "icons": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "identifier": {
+                                    "type": "string"
+                                },
+                                "icon": {
+                                    "type": "string"
+                                },
+                                "label": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "title": "Icons",
+                        "description": "A horizontal list of icons",
+                        "links": [
+                            {
+                                "rel": "More information",
+                                "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry.md#icons"
+                            }
+                        ]
+                    }
+                }
+            },
+            "title": "User Entry",
+            "description": "Define the fields that Setup Manager will prompt for user data while the enrollment actions are running.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry.md"
+                }
+            ],
+            "property_order": 145
+        },
+        "showUserEntryForUserIDs": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "title": "User ID"
+            },
+            "title": "Show User Entry for User IDs",
+            "description": "You can configure Setup Manager to only show the user entry section when specified users have authenticated in enrollment customization.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#showuserentryforuserids"
+                }
+            ],
+            "property_order": 150
         },
         "enrollmentActions": {
             "type": "array",
@@ -1408,7 +1559,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#actions"
                 }
             ],
-            "property_order": 145
+            "property_order": 155
         },
         "finishedScript": {
             "type": "string",
@@ -1420,7 +1571,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#finishedscript"
                 }
             ],
-            "property_order": 150
+            "property_order": 160
         },
         "finishedTrigger": {
             "type": "string",
@@ -1432,7 +1583,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#finishedtrigger"
                 }
             ],
-            "property_order": 155
+            "property_order": 165
         },
         "webhooks": {
             "type": "object",
@@ -1466,11 +1617,81 @@
                                 "title": "URL",
                                 "description": "Webhook URL",
                                 "pattern": "^https://.*$"
+                            },
+                            "username": {
+                                "type": "string",
+                                "title": "Username",
+                                "description": "Username for basic HTTP authentication"
+                            },
+                            "password": {
+                                "type": "string",
+                                "title": "Password",
+                                "description": "Password for basic HTTP authentication"
+                            },
+                            "token": {
+                                "type": "string",
+                                "title": "Token",
+                                "description": "Token for HTTP authentication. May require 'Bearer: ' as a prefix"
                             }
                         }
                     },
                     "title": "Started Webhooks",
                     "description": "Webhooks called when Setup Manager starts its workflow.",
+                    "links": [
+                        {
+                            "rel": "More information",
+                            "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/Webhooks.md"
+                        }
+                    ]
+                },
+                "userEntry": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "kind": {
+                                "type": "string",
+                                "title": "Kind",
+                                "default": "generic",
+                                "description": "Kind of webhook",
+                                "enum": [
+                                    "generic",
+                                    "teams",
+                                    "slack"
+                                ],
+                                "options": {
+                                    "enum_titles": [
+                                        "Generic",
+                                        "Microsoft Teams",
+                                        "Slack"
+                                    ]
+                                }
+                            },
+                            "url": {
+                                "type": "string",
+                                "title": "URL",
+                                "description": "Webhook URL",
+                                "pattern": "^https://.*$"
+                            },
+                            "username": {
+                                "type": "string",
+                                "title": "Username",
+                                "description": "Username for basic HTTP authentication"
+                            },
+                            "password": {
+                                "type": "string",
+                                "title": "Password",
+                                "description": "Password for basic HTTP authentication"
+                            },
+                            "token": {
+                                "type": "string",
+                                "title": "Token",
+                                "description": "Token for HTTP authentication. May require 'Bearer: ' as a prefix"
+                            }
+                        }
+                    },
+                    "title": "Wait for User Entry Webhooks",
+                    "description": "Webhooks called during a waitForUserEntry action (if present).",
                     "links": [
                         {
                             "rel": "More information",
@@ -1506,6 +1727,21 @@
                                 "title": "URL",
                                 "description": "Webhook URL",
                                 "pattern": "^https://.*$"
+                            },
+                            "username": {
+                                "type": "string",
+                                "title": "Username",
+                                "description": "Username for basic HTTP authentication"
+                            },
+                            "password": {
+                                "type": "string",
+                                "title": "Password",
+                                "description": "Password for basic HTTP authentication"
+                            },
+                            "token": {
+                                "type": "string",
+                                "title": "Token",
+                                "description": "Token for HTTP authentication. May require 'Bearer: ' as a prefix"
                             }
                         }
                     },
@@ -1531,7 +1767,7 @@
                     ]
                 }
             },
-            "property_order": 160
+            "property_order": 170
         },
         "networkCheck": {
             "type": "array",
@@ -1580,7 +1816,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/Network.md"
                 }
             ],
-            "property_order": 165
+            "property_order": 175
         },
         "PLEASE_DO_NOT_TRACK": {
             "type": "boolean",
@@ -1593,7 +1829,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/LaunchTracking.md"
                 }
             ],
-            "property_order": 170
+            "property_order": 180
         }
     }
 }
