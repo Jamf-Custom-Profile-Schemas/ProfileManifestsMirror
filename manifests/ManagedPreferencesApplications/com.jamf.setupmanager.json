@@ -340,6 +340,19 @@
             ],
             "property_order": 115
         },
+        "versionCheck": {
+            "type": "boolean",
+            "title": "Version Check",
+            "default": true,
+            "description": "Setup Manager checks once at launch whether a newer version is available on GitHub. Results are logged and shown in About this Mac... See documentation for full details.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#versioncheck"
+                }
+            ],
+            "property_order": 120
+        },
         "networkQualityCheck": {
             "type": "boolean",
             "title": "Network Quality Check",
@@ -351,7 +364,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#networkqualitycheck"
                 }
             ],
-            "property_order": 120
+            "property_order": 125
         },
         "hideDebugLabel": {
             "type": "boolean",
@@ -364,7 +377,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#hidedebuglabel"
                 }
             ],
-            "property_order": 125
+            "property_order": 130
         },
         "simulateMDM": {
             "type": "string",
@@ -380,7 +393,7 @@
                 "Jamf Pro",
                 "Jamf School"
             ],
-            "property_order": 130
+            "property_order": 135
         },
         "help": {
             "type": "object",
@@ -421,7 +434,7 @@
                     ]
                 }
             },
-            "property_order": 135
+            "property_order": 140
         },
         "userEntry": {
             "type": "object",
@@ -1298,7 +1311,7 @@
                     ]
                 }
             },
-            "property_order": 140
+            "property_order": 145
         },
         "userEntries": {
             "type": "array",
@@ -1433,7 +1446,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/UserEntry.md"
                 }
             ],
-            "property_order": 145
+            "property_order": 150
         },
         "showUserEntryForUserIDs": {
             "type": "array",
@@ -1449,7 +1462,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#showuserentryforuserids"
                 }
             ],
-            "property_order": 150
+            "property_order": 155
         },
         "enrollmentActions": {
             "type": "array",
@@ -1559,7 +1572,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#actions"
                 }
             ],
-            "property_order": 155
+            "property_order": 160
         },
         "finishedScript": {
             "type": "string",
@@ -1571,7 +1584,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#finishedscript"
                 }
             ],
-            "property_order": 160
+            "property_order": 165
         },
         "finishedTrigger": {
             "type": "string",
@@ -1583,7 +1596,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/ConfigurationProfile.md#finishedtrigger"
                 }
             ],
-            "property_order": 165
+            "property_order": 170
         },
         "webhooks": {
             "type": "object",
@@ -1767,7 +1780,7 @@
                     ]
                 }
             },
-            "property_order": 170
+            "property_order": 175
         },
         "networkCheck": {
             "type": "array",
@@ -1816,7 +1829,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/Network.md"
                 }
             ],
-            "property_order": 175
+            "property_order": 180
         },
         "PLEASE_DO_NOT_TRACK": {
             "type": "boolean",
@@ -1829,7 +1842,7 @@
                     "href": "https://github.com/jamf/Setup-Manager/blob/main/Docs/LaunchTracking.md"
                 }
             ],
-            "property_order": 180
+            "property_order": 185
         }
     }
 }
