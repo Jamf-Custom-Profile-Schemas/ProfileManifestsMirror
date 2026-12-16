@@ -4,20 +4,27 @@
     "properties": {
         "Tier": {
             "type": "string",
-            "title": "Tier (Standalone version only)",
+            "title": "Update Ring (Standalone App Only)",
             "default": "Production",
-            "description": "Defines the update ring.",
+            "description": "The sync app update ring for users. When set, users can't change it.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://docs.microsoft.com/en-us/onedrive/deploy-and-configure-on-macos#tier"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#tier"
                 }
             ],
             "enum": [
-                "Production",
                 "Insiders",
+                "Production",
                 "Enterprise"
             ],
+            "options": {
+                "enum_titles": [
+                    "Insiders",
+                    "Production (Default)",
+                    "Enterprise (Deferred)"
+                ]
+            },
             "property_order": 5
         }
     }

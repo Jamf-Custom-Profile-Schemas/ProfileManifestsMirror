@@ -1,331 +1,168 @@
 {
-    "title": "Microsoft OneDrive (com.microsoft.OneDrive)",
-    "description": "Microsoft OneDrive settings",
+    "title": "Microsoft OneDrive (Standalone) (com.microsoft.OneDrive)",
+    "description": "Managed settings for the direct-download variant of Microsoft OneDrive.",
     "properties": {
-        "DisablePersonalSync": {
+        "OpenAtLogin": {
             "type": "boolean",
-            "title": "Disable Personal Accounts",
-            "default": true,
-            "description": "Prevents users from adding or syncing personal accounts.",
+            "title": "Open at Login",
+            "description": "If true, OneDrive starts automatically when the user logs in. Deprecated: use a Managed Login Items (com.apple.servicemanagement) payload for OneDrive's background services instead.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#DisablePersonalSync"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#openatlogin"
                 }
             ],
             "property_order": 5
         },
-        "DisableTutorial": {
+        "HideDockIcon": {
             "type": "boolean",
-            "title": "Disable Tutorial Screens",
-            "description": "Disable tutorial screens during first setup.",
+            "title": "Hide Dock Icon",
+            "description": "If true, the OneDrive Dock icon is hidden even while the app is running.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#DisableTutorial"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#hidedockicon"
                 }
             ],
             "property_order": 10
         },
-        "DefaultFolderLocation": {
-            "type": "array",
-            "items": {
-                "type": "object",
-                "properties": {
-                    "TenantID": {
-                        "type": "string",
-                        "title": "Tenant ID",
-                        "description": "The TenantID value is a string that determines the tenants to whom the default folder location setting is applicable.",
-                        "links": [
-                            {
-                                "rel": "More information",
-                                "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#TenantID"
-                            }
-                        ]
-                    },
-                    "DefaultFolderPath": {
-                        "type": "string",
-                        "title": "Path",
-                        "links": [
-                            {
-                                "rel": "More information",
-                                "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#defaultfolderlocation"
-                            }
-                        ]
-                    }
-                }
-            },
-            "title": "Default Folder Location",
-            "description": "OneDrive folder default location. Specifies the default location of the OneDrive folder for each organization.",
+        "DisableTutorial": {
+            "type": "boolean",
+            "title": "Disable Tutorial",
+            "description": "If true, the tutorial isn't shown to users after they set up OneDrive.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#DefaultFolderLocation"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#disabletutorial"
                 }
             ],
             "property_order": 15
         },
-        "AutomaticUploadBandwidthPercentage": {
+        "DisableFREAnimation": {
             "type": "integer",
-            "title": "Automatic upload bandwidth percentage",
-            "description": "Percentage of local upload bandwidth that the sync client can use.",
+            "title": "Disable Setup Animation",
+            "description": "If set to 1, animations aren't shown during OneDrive Setup.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#AutomaticUploadBandwidthPercentage"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#disablefreanimation"
                 }
             ],
             "property_order": 20
         },
-        "UploadBandwidthLimited": {
+        "DisableFirstDeleteDialog": {
             "type": "integer",
-            "title": "Maximum Upload Bandwidth",
-            "description": "Upload throughput in KB/sec that the sync client can use.",
+            "title": "Disable First Delete Dialog",
+            "description": "If set to 1, users don't see the \"Deleted files are removed everywhere\" reminder when they delete files locally (\"Deleted files are removed for everyone\" for synced team sites).",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#UploadBandwidthLimited"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#disablefirstdeletedialog"
                 }
             ],
             "property_order": 25
         },
-        "DownloadBandwidthLimited": {
-            "type": "integer",
-            "title": "Maximum Download Bandwidth",
-            "description": "Sets the maximum download throughput rate in kilobytes (KB)/sec for computers running the OneDrive sync client.",
+        "DefaultFolder": {
+            "type": "object",
+            "title": "Default Folder Location",
+            "description": "The default location of the OneDrive folder for the specified organization. The path is created if it doesn't already exist.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#DownloadBandwidthLimited"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#defaultfolderlocation"
                 }
             ],
+            "properties": {
+                "Path": {
+                    "type": "string",
+                    "title": "Path",
+                    "description": "The default location of the OneDrive folder. Use ~/ for the user's home directory."
+                },
+                "TenantId": {
+                    "type": "string",
+                    "title": "Tenant ID",
+                    "description": "The ID of the tenant the default folder location applies to."
+                }
+            },
             "property_order": 30
-        },
-        "HideDockIcon": {
-            "type": "boolean",
-            "title": "Hide Dock Icon",
-            "description": "Hides the OneDrive dock icon even when the application is running.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#HideDockIcon"
-                }
-            ],
-            "property_order": 35
-        },
-        "OpenAtLogin": {
-            "type": "boolean",
-            "title": "Open at Login",
-            "description": "Automatically start OneDrive when the user logs in.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#OpenAtLogin"
-                }
-            ],
-            "property_order": 40
-        },
-        "SharePointOnPremFrontDoorUrl": {
-            "type": "string",
-            "title": "SharePoint Server Front Door URL",
-            "description": "The URL of the on-premises SharePoint Server.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#SharePointOnPremFrontDoorUrl"
-                }
-            ],
-            "property_order": 45
-        },
-        "SharePointOnPremPrioritizationPolicy": {
-            "type": "integer",
-            "title": "Prioritize SharePoint Server on-premise",
-            "default": 0,
-            "description": "Determines whether or not the sync app should set up sync for SharePoint Server on-premises or SharePoint in Microsoft 365 first during the first-run scenario when the account is the same for both SharePoint Server and SharePoint in Microsoft 365 in a hybrid scenario.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#sharepointonpremprioritizationpolicy"
-                }
-            ],
-            "property_order": 50
-        },
-        "SharePointOnPremTenantName": {
-            "type": "string",
-            "title": "SharePoint Server Tenant Name",
-            "description": "The name that will be used when creating a folder to sync the on-premises SharePoint Server files.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#SharePointOnPremTenantName"
-                }
-            ],
-            "property_order": 55
-        },
-        "SharePointOnPremPrioritzationPolicy": {
-            "type": "integer",
-            "title": "SharePoint OnPrem Prioritization",
-            "description": "Determines whether or not the client should set up sync for SharePoint Server or SharePoint Online first during the first-run scenario.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#SharePointOnPremPrioritzationPolicy"
-                }
-            ],
-            "enum": [
-                0,
-                1
-            ],
-            "options": {
-                "enum_titles": [
-                    "SharePoint Online",
-                    "SharePoint Server"
-                ]
-            },
-            "property_order": 60
-        },
-        "DefaultToBusinessFRE": {
-            "type": "boolean",
-            "description": "Default to OneDrive Business",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#DefaultToBusinessFRE"
-                }
-            ],
-            "property_order": 65
-        },
-        "EnableAddAccounts": {
-            "type": "boolean",
-            "description": "Allow users to add accounts to OneDrive",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#EnableAddAccounts"
-                }
-            ],
-            "property_order": 70
-        },
-        "FilesOnDemandEnabled": {
-            "type": "boolean",
-            "title": "Enable Files On-Demand",
-            "description": "When set to true, new users who set up the sync app will download online-only files by default. When set to false, Files On-Demand will be disabled and users won't be able to turn it on.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#FilesOnDemandEnabled"
-                }
-            ],
-            "property_order": 75
-        },
-        "IsHydrationToastAllowed": {
-            "type": "boolean",
-            "description": "When set to false, toasts will not appear when applications trigger the download of file contents.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#IsHydrationToastAllowed"
-                }
-            ],
-            "property_order": 80
-        },
-        "HydrationDisallowedApps": {
-            "type": "string",
-            "description": "String in JSON format. AppID can be either the BSD process name or the bundle display name. \nMaxBuildVersion denotes the maximum build version of the application that will be blocked. \nMaxBundleVersion denotes the maximum bundle version of the application that will be blocked.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#HydrationDisallowedApps"
-                }
-            ],
-            "property_order": 85
-        },
-        "EnableODIgnore": {
-            "type": "array",
-            "items": {
-                "type": "string",
-                "title": "Ignore rule"
-            },
-            "title": "OneDrive Sync Ignore Rules",
-            "description": "This setting lets you enter keywords to prevent the OneDrive sync app from uploading certain files to OneDrive or SharePoint. You can enter complete names, such as \"setup.exe\" or use the asterisk (*) as a wildcard character to represent a series of characters, such as *.pst. Keywords aren't case-sensitive.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#EnableODIgnore"
-                }
-            ],
-            "property_order": 90
-        },
-        "EnableSyncAdminReports": {
-            "type": "integer",
-            "title": "Enable Sync Admin Reports",
-            "default": 0,
-            "description": "This setting lets the OneDrive sync app report device and health data that's to be included in sync admin reports. You must enable this setting on the devices you want to get reports from.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#enablesyncadminreports"
-                }
-            ],
-            "property_order": 95
-        },
-        "EnableAllOcsiClients": {
-            "type": "boolean",
-            "title": "Enable All Osci Clients",
-            "description": "This setting lets multiple users use the Microsoft 365 Apps for enterprise, Office 2019, or Office 2016 desktop apps to simultaneously edit an Office file stored in OneDrive. It also lets users share files from the Office desktop apps.",
-            "links": [
-                {
-                    "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#EnableAllOcsiClients"
-                }
-            ],
-            "property_order": 100
         },
         "DisableAutoConfig": {
             "type": "integer",
-            "title": "Disable Auto Config",
+            "title": "Disable Automatic Sign-In",
             "default": 0,
-            "description": "Determines whether or not the sync app can automatically sign in.\n\nIf you enable this setting, the sync app is prevented from automatically signing with an existing Microsoft Entra credential that is made available to Microsoft applications.",
+            "description": "If set to 1, the sync app is prevented from signing in automatically with an existing Microsoft Entra credential that is available to Microsoft applications.",
             "links": [
                 {
                     "rel": "More information",
                     "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#disableautoconfig"
                 }
             ],
-            "property_order": 105
+            "property_order": 35
         },
-        "DisableHydrationToast": {
+        "DefaultToBusinessFRE": {
             "type": "boolean",
-            "title": "Disable Hydration Toast",
-            "description": "This setting prevents toasts from appearing when applications cause file contents to be downloaded.",
+            "title": "Default to OneDrive for Business",
+            "description": "If true, setup defaults to a work or school account instead of a personal account.",
+            "property_order": 40
+        },
+        "EnableSyncAdminReports": {
+            "type": "integer",
+            "title": "Enable Sync Admin Reports",
+            "default": 0,
+            "description": "If set to 1, the sync app reports device and health data for the sync admin reports in the Apps Admin Center. Must be set on every device you want reports from.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#DisableHydrationToast"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#enablesyncadminreports"
                 }
             ],
-            "property_order": 110
+            "property_order": 45
+        },
+        "EnableAllOcsiClients": {
+            "type": "boolean",
+            "title": "Enable Office Co-Authoring",
+            "description": "Lets multiple users of the Office desktop apps edit an Office file stored in OneDrive at the same time, and lets users share files from the Office desktop apps.",
+            "property_order": 50
+        },
+        "DisablePersonalSync": {
+            "type": "boolean",
+            "title": "Disable Personal Accounts",
+            "default": true,
+            "description": "If true, users can't sign in to or sync personal OneDrive accounts. Users already syncing a personal account are signed out.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#disablepersonalsync"
+                }
+            ],
+            "property_order": 55
+        },
+        "EnableAddAccounts": {
+            "type": "boolean",
+            "title": "Enable Adding Accounts",
+            "description": "If true, users can add accounts to OneDrive.",
+            "property_order": 60
         },
         "BlockExternalSync": {
             "type": "boolean",
             "title": "Block External Sync",
-            "description": "This setting prevents the sync app from syncing libraries and folders shared from other organizations. Set the setting's value to True, to prevent the users from syncing OneDrive, SharePoint libraries, and folders with organizations other than the user's own organization.",
+            "description": "If true, users can't sync OneDrive and SharePoint libraries and folders shared from other organizations.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#BlockExternalSync"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#blockexternalsync"
                 }
             ],
-            "property_order": 115
+            "property_order": 65
         },
         "AllowTenantList": {
             "type": "object",
-            "title": "Allow Tenant List",
-            "description": "This setting prevents the users from uploading files to other organizations by specifying a list of allowed tenant IDs. If you enable this setting, the user gets an error if they attempt to add an account from an organization that isn't in the allowed tenants list.",
+            "title": "Allowed Tenants",
+            "description": "Only accounts from the listed tenant IDs, with the value set to true, can sync. Takes priority over Blocked Tenants: don't configure both.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#AllowTenantList"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#allowtenantlist"
                 }
             ],
             "properties": {
@@ -335,15 +172,15 @@
                 },
                 "{{value}}": {
                     "type": "boolean",
-                    "title": "Check to Allow"
+                    "title": "Allow"
                 }
             },
-            "property_order": 120
+            "property_order": 70
         },
         "BlockTenantList": {
             "type": "object",
-            "title": "Block Tenant List",
-            "description": "This setting prevents the users from uploading files to organizations that are included in the blocked tenant IDs list. If you enable this setting, the users get an error if they attempt to add an account from an organization that is blocked. If a user has already added an account for a blocked organization, the files stop syncing.",
+            "title": "Blocked Tenants",
+            "description": "Accounts from the listed tenant IDs, with the value set to true, can't sync. Has no effect if Allowed Tenants is configured: don't configure both.",
             "links": [
                 {
                     "rel": "More information",
@@ -353,81 +190,266 @@
             "properties": {
                 "{{key}}": {
                     "type": "string",
-                    "title": "TenantID"
+                    "title": "Tenant ID"
                 },
                 "{{value}}": {
                     "type": "boolean",
-                    "title": "Check to Block"
+                    "title": "Block"
                 }
             },
-            "property_order": 125
+            "property_order": 75
         },
-        "KFMOptInWithWizard": {
+        "FilesOnDemandEnabled": {
+            "type": "boolean",
+            "title": "Enable Files On-Demand",
+            "description": "If true, new users who set up the sync app download online-only files by default. If false, Files On-Demand is disabled and users can't turn it on.",
+            "property_order": 80
+        },
+        "HydrationDisallowedApps": {
             "type": "string",
-            "title": "Prompt Users to Move Known Folders",
+            "title": "Apps Blocked from Downloading Online-Only Files",
+            "description": "JSON array of apps that can't automatically download online-only files. ApplicationId is the BSD process name or the bundle display name. MaxBundleVersion and MaxBuildVersion are the highest versions of the app that are blocked.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#KFMOptInWithWizard"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#hydrationdisallowedapps"
+                }
+            ],
+            "property_order": 85
+        },
+        "IsHydrationToastAllowed": {
+            "type": "boolean",
+            "title": "Allow Download Notifications",
+            "description": "If false, no notification appears when an app causes file contents to be downloaded.",
+            "property_order": 90
+        },
+        "DisableHydrationToast": {
+            "type": "boolean",
+            "title": "Disable Download Notifications",
+            "description": "If true, no notification appears when an app causes file contents to be downloaded.",
+            "property_order": 95
+        },
+        "EnableODIgnore": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "title": "Keyword"
+            },
+            "title": "Excluded File Names",
+            "description": "Keywords for files the sync app doesn't upload. Use complete names such as setup.exe, or * as a wildcard, such as *.pst. Not case-sensitive.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#enableodignore"
+                }
+            ],
+            "property_order": 100
+        },
+        "EnableODIgnoreFolders": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "title": "Folder Name"
+            },
+            "title": "Excluded Folder Names",
+            "description": "Complete names of folders the sync app doesn't upload. Not case-sensitive. Wildcards aren't supported. Restart the sync app after changing this setting.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#enableodignorefolders"
+                }
+            ],
+            "property_order": 105
+        },
+        "DisableDefaultODIgnoreList": {
+            "type": "boolean",
+            "title": "Disable Default Exclusion List",
+            "description": "If true, Microsoft's default list of excluded file extensions and folder names isn't applied. Applies to work or school accounts only. Restart the sync app after changing this setting.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#disabledefaultodignorelist"
+                }
+            ],
+            "property_order": 110
+        },
+        "DisableChangesToODIgnoreList": {
+            "type": "boolean",
+            "title": "Prevent Changes to Exclusions",
+            "description": "If true, users can't add or remove upload exclusions in OneDrive settings. Applies to work or school accounts only. Restart the sync app after changing this setting.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#disablechangestoodignorelist"
+                }
+            ],
+            "property_order": 115
+        },
+        "LocalMassDeleteFileDeleteThreshold": {
+            "type": "integer",
+            "title": "Mass Delete Notification Threshold",
+            "default": 200,
+            "description": "Number of files a user can delete from a local OneDrive folder before they're notified that the files will also be deleted from the cloud.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#localmassdeletefiledeletethreshold"
+                }
+            ],
+            "property_order": 120
+        },
+        "AddedFolderHardDeleteOnUnmount": {
+            "type": "boolean",
+            "title": "Hard-Delete Unmounted Added Folders",
+            "description": "If true, the contents of an Added Folder are permanently deleted when it is unmounted. Otherwise they're moved to the Trash.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#addedfolderharddeleteonunmount"
+                }
+            ],
+            "property_order": 125
+        },
+        "AddedFolderUnmountOnPermissionsLoss": {
+            "type": "boolean",
+            "title": "Remove Added Folders on Permissions Loss",
+            "description": "If true, an Added Folder and its contents are permanently deleted when the user loses permission to it. Otherwise the folder is marked in error and the user is prompted to remove it.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#addedfolderunmountonpermissionsloss"
                 }
             ],
             "property_order": 130
         },
-        "KFMSilentOptIn": {
-            "type": "string",
-            "title": "Silently Move Known Folders",
+        "AutomaticUploadBandwidthPercentage": {
+            "type": "integer",
+            "title": "Automatic Upload Bandwidth",
+            "description": "Percentage of the available bandwidth the sync app can use for uploading files.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#KFMSilentOptIn"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#automaticuploadbandwidthpercentage"
                 }
             ],
             "property_order": 135
         },
-        "KFMSilentOptInDesktop": {
-            "type": "boolean",
-            "title": "Silently Opt in Desktop to Known Folders",
-            "description": "Enable to silently opt-in the user's Desktop folder.",
+        "UploadBandwidthLimited": {
+            "type": "integer",
+            "title": "Maximum Upload Bandwidth",
+            "description": "Maximum upload throughput rate the sync app can use.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#KFMSilentOptInDesktop"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#uploadbandwidthlimited"
                 }
             ],
             "property_order": 140
         },
-        "KFMSilentOptInDocuments": {
-            "type": "boolean",
-            "title": "Silently Opt in Documents to Known Folders",
-            "description": "Enable to silently opt-in the user's Documents folder.",
+        "DownloadBandwidthLimited": {
+            "type": "integer",
+            "title": "Maximum Download Bandwidth",
+            "description": "Maximum download throughput rate the sync app can use.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#KFMSilentOptInDocuments"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#downloadbandwidthlimited"
                 }
             ],
             "property_order": 145
         },
-        "KFMSilentOptInWithNotification": {
-            "type": "boolean",
-            "title": "Silently Opt in with Notification",
-            "description": "If enabled, displays a notification to users after their folders have been redirected.",
+        "MinDiskSpaceLimitInMB": {
+            "type": "integer",
+            "title": "Minimum Free Disk Space",
+            "description": "The sync app stops downloading files when available disk space falls below this amount, and prompts users to free up space.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#KFMSilentOptInWithNotification"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#mindiskspacelimitinmb"
                 }
             ],
             "property_order": 150
         },
-        "KFMBlockOptIn": {
+        "WarningMinDiskSpaceLimitInMB": {
             "type": "integer",
-            "title": "Block Opt-in",
-            "description": "If enabled, will prevent KFM opt-in.",
+            "title": "Low Disk Space Warning",
+            "description": "Users are warned when a download leaves them with less than this amount of available disk space.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#KFMBlockOptIn"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#warningmindiskspacelimitinmb"
+                }
+            ],
+            "property_order": 155
+        },
+        "KFMOptInWithWizard": {
+            "type": "string",
+            "title": "Prompt Users to Back Up Folders",
+            "description": "Tenant ID. Users syncing OneDrive see a wizard that prompts them to move their Desktop and Documents folders to OneDrive.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#kfmoptinwithwizard"
+                }
+            ],
+            "property_order": 160
+        },
+        "KFMSilentOptIn": {
+            "type": "string",
+            "title": "Silently Back Up Folders",
+            "description": "Tenant ID. Moves the users' Desktop and Documents folders to OneDrive without user interaction. Use the Desktop and Documents settings below to move only one of them.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#kfmsilentoptin"
+                }
+            ],
+            "property_order": 165
+        },
+        "KFMSilentOptInDesktop": {
+            "type": "boolean",
+            "title": "Silently Back Up Desktop",
+            "description": "If true, the Desktop folder is moved by Silently Back Up Folders.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#kfmsilentoptin"
+                }
+            ],
+            "property_order": 170
+        },
+        "KFMSilentOptInDocuments": {
+            "type": "boolean",
+            "title": "Silently Back Up Documents",
+            "description": "If true, the Documents folder is moved by Silently Back Up Folders.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#kfmsilentoptin"
+                }
+            ],
+            "property_order": 175
+        },
+        "KFMSilentOptInWithNotification": {
+            "type": "boolean",
+            "title": "Notify After Silent Backup",
+            "description": "If true, users are notified after their folders are moved by Silently Back Up Folders.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#kfmsilentoptin"
+                }
+            ],
+            "property_order": 180
+        },
+        "KFMBlockOptIn": {
+            "type": "integer",
+            "title": "Block Folder Backup",
+            "description": "Prevents users from moving their Desktop and Documents folders to any OneDrive account. Has no effect if Prompt Users to Back Up Folders or Silently Back Up Folders is configured.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#kfmblockoptin"
                 }
             ],
             "enum": [
@@ -437,24 +459,71 @@
             ],
             "options": {
                 "enum_titles": [
-                    "Don't Block Opt-in",
-                    "Prevent Known Folder Move",
-                    "Prevent & Redirect Previous KFM'd Folders to the Device"
+                    "Don't Block",
+                    "Block Folder Backup",
+                    "Block and Redirect Backed-Up Folders to the Device"
                 ]
             },
-            "property_order": 155
+            "property_order": 185
         },
         "KFMBlockOptOut": {
             "type": "boolean",
-            "title": "Block KFM Opt-out",
-            "description": "If enabled, prevents users from redirecting their known folders to the Mac.",
+            "title": "Prevent Users from Stopping Backup",
+            "description": "If true, users must keep their Desktop and Documents folders backed up to OneDrive.",
             "links": [
                 {
                     "rel": "More information",
-                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#KFMBlockOptOut"
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#kfmblockoptout"
                 }
             ],
-            "property_order": 160
+            "property_order": 190
+        },
+        "SharePointOnPremFrontDoorUrl": {
+            "type": "string",
+            "title": "SharePoint Server URL",
+            "description": "URL of the on-premises SharePoint Server 2019 that the sync app authenticates and syncs against.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#sharepointonpremfrontdoorurl"
+                }
+            ],
+            "property_order": 195
+        },
+        "SharePointOnPremTenantName": {
+            "type": "string",
+            "title": "SharePoint Server Tenant Name",
+            "description": "Name used for the folder that syncs SharePoint Server files (OneDrive – TenantName). If not set, the first segment of the SharePoint Server URL is used.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#sharepointonpremtenantname"
+                }
+            ],
+            "property_order": 200
+        },
+        "SharePointOnPremPrioritizationPolicy": {
+            "type": "integer",
+            "title": "SharePoint Server Prioritization",
+            "default": 0,
+            "description": "In hybrid setups where the account is the same for SharePoint Server and SharePoint in Microsoft 365, which one the sync app sets up first.",
+            "links": [
+                {
+                    "rel": "More information",
+                    "href": "https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos#sharepointonpremprioritizationpolicy"
+                }
+            ],
+            "enum": [
+                0,
+                1
+            ],
+            "options": {
+                "enum_titles": [
+                    "SharePoint in Microsoft 365",
+                    "SharePoint Server"
+                ]
+            },
+            "property_order": 205
         }
     }
 }
